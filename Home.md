@@ -2,6 +2,15 @@
 
 Server-sided Fabric & Quilt mod to make death less frustrating. On this wiki, you'll find overviews for the command and config.
 
+## Dropped Item Glows
+
+![An example of the item glow up close](https://i.imgur.com/Ps0mbnO.png)
+
+When a player dies, their items will be given a glowing outline in order to help players find them again, for example in
+cave systems.
+
+For more information, see [[Dropped Item Glow]].
+
 ## Command
 
 Lenient Death has a command to configure the mod in-game, as well as manage a player's per-player setting. For more details, see [[Command]].
