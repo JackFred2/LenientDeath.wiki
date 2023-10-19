@@ -11,6 +11,19 @@ The primary feature, Lenient Death will allow you to keep _some_ of your items o
 
 For more information, see [[Preserve Items on Death]].
 
+## Preserved Experience on Death
+
+When a player dies, they can keep some or all of their experience. Disabled by default.
+
+For more information, see [[Preserve Experience on Death]].
+
+## Per-Player Mode
+
+The above two features can optionally be used on a per-player basis, in case a player wants to opt out, or you want to
+manage it via permissions or similar.
+
+For more information, see [[Per-Player]].
+
 ## Dropped Item Glows
 
 ![An example of the item glow up close](https://i.imgur.com/Ps0mbnO.png)
@@ -19,6 +32,12 @@ When a player dies, their items will be given a glowing outline in order to help
 cave systems.
 
 For more information, see [[Dropped Item Glow]].
+
+## Extended Death Item Lifetime
+
+When a player dies, their dropped items can be given an extended lifetime. Disabled by default.
+
+For more information, see [[Extended Death Item Lifetime]].
 
 ## Command
 
