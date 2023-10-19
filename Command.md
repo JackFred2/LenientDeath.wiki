@@ -64,6 +64,7 @@ Allows a player to check another person's Per-Player status.
 
 Requires Per-Player mode to be enabled for items and/or experience.
 
+If the player has the ability to [change others' status](#change-others), then they are implicitly allowed to use this command.
 
 - Permissions Key: `lenientdeath.command.per_player.check_others`
 - Otherwise: Operator (permission level > `4`).
@@ -85,25 +86,25 @@ Requires Per-Player mode to be enabled for items and/or experience.
 
 If the player has the ability to [change others' status](#change-others), then they are implicitly allowed to use this command.
 
-- Permissions Key: `lenientdeath.command.per_player.check_self`
-- Otherwise: Always Available
+- Permissions Key: `lenientdeath.command.per_player.change_self`
+- Otherwise: `$.perPlayer.playersCanChangeTheirOwnSetting` is `true` in the config.
 
-### Check Others
+### Change Others
 
-Allows a player to check another person's Per-Player status.
+Allows a player to change another person's Per-Player status.
 
-- `/lenientdeath perPlayer check <player>` - Check another player's per-player status.
+- `/lenientdeath perPlayer <enable|disable> <player>` - Change another player's per-player status.
 
 #### Examples
 
-- `/lenientdeath perPlayer check jeb_`
-- `/ld perPlayer check Dinnerbone`
+- `/lenientdeath perPlayer enable jeb_`
+- `/ld perPlayer disable Dinnerbone`
 
 #### Requirements
 
 Requires Per-Player mode to be enabled for items and/or experience.
 
-- Permissions Key: `lenientdeath.command.per_player.check_others`
+- Permissions Key: `lenientdeath.command.per_player.change_others`
 - Otherwise: Operator (permission level > `4`).
 
 ## Config Subcommand
