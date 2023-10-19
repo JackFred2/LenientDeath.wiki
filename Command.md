@@ -24,9 +24,9 @@ Does not require any special permissions, though will not be sent if a player ca
 - `/lenientdeath`
 - `/ld` (alias)
 
-## Per-player Subcommand
+## Per-Player Subcommand
 
-Allows a player to view and edit their own or others' per-player settings, if enabled on the server. For more information, see [[Per-Player Mode]].
+Allows a player to view and edit their own or others' Per-Player settings, if enabled on the server. For more information, see [[Per-Player Mode]].
 
 - `/lenientdeath perPlayer <subcommand>`
 
@@ -34,7 +34,7 @@ Allows a player to view and edit their own or others' per-player settings, if en
 
 Allows a player to check their own Per-Player status.
 
-- `/lenientdeath perPlayer check` - Check your own per-player status.
+- `/lenientdeath perPlayer check` - Check your own Per-Player status.
 
 #### Examples
 
@@ -53,7 +53,7 @@ If the player has the ability to [check others' status](#check-others) or [chang
 
 Allows a player to check another person's Per-Player status.
 
-- `/lenientdeath perPlayer check <player>` - Check another player's per-player status.
+- `/lenientdeath perPlayer check <player>` - Check another player's Per-Player status.
 
 #### Examples
 
@@ -71,7 +71,7 @@ If the player has the ability to [change others' status](#change-others), then t
 
 ### Change Self
 
-Allows a player to changetheir own Per-Player status.
+Allows a player to change their own Per-Player status.
 
 - `/lenientdeath perPlayer <enable|disable>` - Enable or disable your own Per-Player status.
 
@@ -93,7 +93,7 @@ If the player has the ability to [change others' status](#change-others), then t
 
 Allows a player to change another person's Per-Player status.
 
-- `/lenientdeath perPlayer <enable|disable> <player>` - Change another player's per-player status.
+- `/lenientdeath perPlayer <enable|disable> <player>` - Change another player's Per-Player status.
 
 #### Examples
 
