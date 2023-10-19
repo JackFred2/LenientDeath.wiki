@@ -1,0 +1,1 @@
+Lenient Death has the option of extending a dead player's drop's lifetime from the default 5 minutes. This puts less pressure on players to recover their items.
