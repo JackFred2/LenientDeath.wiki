@@ -1,0 +1,1 @@
+Lenient Death adds a feature where, when a player dies, their items are given a glow through walls.
