@@ -2,6 +2,15 @@
 
 Server-sided Fabric & Quilt mod to make death less frustrating. On this wiki, you'll find overviews for the command and config.
 
+## Preserved Items on Death
+
+![A GIF showing a player dying and keeping their armour and tools, but not ores](https://i.imgur.com/dVXWpMb.gif)
+
+The primary feature, Lenient Death will allow you to keep _some_ of your items on death. Think of it as a filtered
+`/gamerule keepInventory`.
+
+For more information, see [[Preserve Items on Death]].
+
 ## Dropped Item Glows
 
 ![An example of the item glow up close](https://i.imgur.com/Ps0mbnO.png)

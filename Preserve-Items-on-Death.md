@@ -1,4 +1,4 @@
-The primary feature of the mod, Lenient Death allows you to preserve _specific_ on death. You can think of it as a filtered `/gamerule keepInventory`.
+The primary feature of the mod, Lenient Death allows you to preserve _specific_ items on death. You can think of it as a filtered `/gamerule keepInventory`.
 
 ## Images
 
@@ -16,12 +16,12 @@ When deciding if an item should be preserved, the following order of evaluation 
 1. [NBT Key Checking](#nbt-key-checking)
 2. [Always Dropped Filters](#always-dropped-filters)
 3. [Always Preserved Filters](#always-preserved-filters)
-4. Item Type Checking
-5. Randomizer
+4. [Item Type Checking](#by-item-type)
+5. [Randomizer](#randomizer)
 
 If none of the above give a decision, the item will default to being dropped.
 
-You can use a utility [command](Command.md#item-safety-tester) to see if an item will be preserved.
+You can use a [utility command](Command#item-safety-tester) to see if an item will be preserved.
 
 ## Configuration
 
