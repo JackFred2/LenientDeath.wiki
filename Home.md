@@ -29,6 +29,9 @@ Whether the config file watcher should be enabled. This allows the mod to auto-r
 
 - Options: `true`, `false`
 - Default: `true`
+- Commands: 
+  - `/ld config config enableFileWatcher` - Check the current enabled status of the file watcher.
+  - `/ld config config enableFileWatcher <true|false>` - Enable or disable the file watcher.
 
 #### `$.config.stripComments`
 
@@ -36,3 +39,6 @@ Whether the config comments should be removed when saving the file. Not recommen
 
 - Options: `true`, `false`
 - Default: `false`
+- Commands:
+    - `/ld config config stripComments` - Check whether comments are stripped from the config file.
+    - `/ld config config stripComments <true|false>` - Change whether comments are stripped from the config file.
