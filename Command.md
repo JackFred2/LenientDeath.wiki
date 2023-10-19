@@ -26,7 +26,7 @@ Does not require any special permissions, though will not be sent if a player ca
 
 ## Per-Player Subcommand
 
-Allows a player to view and edit their own or others' Per-Player settings, if enabled on the server. For more information, see [[Per-Player Mode]].
+Allows a player to view and edit their own or others' Per-Player settings, if enabled on the server. For more information, see [[Per-Player]].
 
 - `/lenientdeath perPlayer <subcommand>`
 
