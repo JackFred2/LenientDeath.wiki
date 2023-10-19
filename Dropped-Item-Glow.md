@@ -49,7 +49,7 @@ When a glowing outline is added to a death drop item, who should it be shown to?
 - Default: `dead_player_and_team`
 - Commands:
   - `/ld config droppedItemGlow glowVisibility` - Check who item glows are shown to.
-  - `/ld config droppedItemGlow enabled <dead_player|dead_player_and_team|everyone>` - Change who item glows are shown to.
+  - `/ld config droppedItemGlow glowVisibility <dead_player|dead_player_and_team|everyone>` - Change who item glows are shown to.
 
 #### `$.droppedItemGlow.noTeamIsValidTeam`
 
