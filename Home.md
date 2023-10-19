@@ -2,11 +2,37 @@
 
 Server-sided Fabric & Quilt mod to make death less frustrating. On this wiki, you'll find overviews for the command and config.
 
-# Config
+## Command
 
-Stored in a JSON5 file under your `config` folder. For details of it's options, see [[Config]].
+Lenient Death has a command to configure the mod in-game, as well as manage a player's per-player setting. For more details, see [[Command]].
 
-# Command
+Usage: `/lenientdeath`, or `/ld`.
 
-Configurable in config, the default commands are `/lenientdeath` and `/ld`. These have appropriate permission strings attached for use with a plugin
-such as LuckPerms. For more details, see [[Command]].
+## Config
+
+Lenient Death's config is stored in a JSON5 file under your `config` folder.
+
+### Editing via command
+
+To edit the config via the in-game command, you must either be an Operator on the server, or have the `lenientdeath.command.config` permission if a 
+plugin is available.
+
+### Editing via text file
+
+The config file contains detailed comments for each option, and will auto-reload on the server when the file is updated. More information for each option can be found on it's appropriate wiki page.
+
+### Meta Config Overview
+
+#### `$.config.enableFileWatcher`
+
+Whether the config file watcher should be enabled. This allows the mod to auto-reload config file updates without needing to reload the game. Note that enabling this option after it's disabled will need either a server reload or the command to be used.
+
+- Options: `true`, `false`
+- Default: `true`
+
+#### `$.config.stripComments`
+
+Whether the config comments should be removed when saving the file. Not recommended, this is used by myself for development purposes.
+
+- Options: `true`, `false`
+- Default: `false`
