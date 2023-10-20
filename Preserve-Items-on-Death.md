@@ -271,3 +271,45 @@ Whether items have a random chance to be preserved, if otherwise undecided for.
 - Commands:
   - `/ld config preserveItemsOnDeath randomizer preservedPercentage` - Check the current preservation chance.
   - `/ld config preserveItemsOnDeath randomizer preservedPercentage <newChance>` - Change the preservation chance.
+
+### Randomizer Luck
+
+The randomizer can be affected by a player's luck attribute. The full formula for the preservation chance is as follows:
+
+```python
+luck = player.getLuck() # Luck attribute value
+chance = preservedPercentage * (1 + (luck * luckMultiplierFactor)) + (luck * luckAdditiveFactor)
+```
+
+To disable luck-based chances, set both factors to 0. It is recommended to only use one factor at a time.
+
+To give yourself some items to test this feature, use the following commands:
+
+```
+/give @s iron_helmet{AttributeModifiers:[{AttributeName:"generic.luck", Name:"generic.luck", Slot: "head", Amount:1.0, Operation:0, UUID:[I; 4000, -3458, 43241, 6246]}]} 1
+/give @s iron_chestplate{AttributeModifiers:[{AttributeName:"generic.luck", Name:"generic.luck", Slot: "chest", Amount:2.0, Operation:0, UUID:[I; 4000, -3458, 43241, 541243]}]} 1
+/give @s iron_leggings{AttributeModifiers:[{AttributeName:"generic.luck", Name:"generic.luck", Slot: "legs", Amount:0.5, Operation:0, UUID:[I; 4000, -3458, 43241, -3245]}]} 1
+/give @s iron_boots{AttributeModifiers:[{AttributeName:"generic.luck", Name:"generic.luck", Slot: "feet", Amount:-1.0, Operation:0, UUID:[I; 4000, -3458, 43241, -543782]}]} 1
+```
+
+#### `$.preserveItemsOnDeath.randomizer.luckAdditiveFactor`
+
+How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players). This is applied after
+the [multiplier factor](#preserveitemsondeathrandomizerluckmultiplierfactor).
+
+- Options: `[0, 200]`, treated as a percentage
+- Default: `20`
+- Commands:
+  - `/ld config preserveItemsOnDeath randomizer luckAdditiveFactor` - Check the current luck additive factor.
+  - `/ld config preserveItemsOnDeath randomizer luckAdditiveFactor <newFactor>` - Change the luck additive factor.
+
+#### `$.preserveItemsOnDeath.randomizer.luckMultiplierFactor`
+
+How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players). This is applied before
+the [additive factor](#preserveitemsondeathrandomizerluckadditivefactor).
+
+- Options: `[0, 10]`
+- Default: `0`
+- Commands:
+  - `/ld config preserveItemsOnDeath randomizer luckMultiplierFactor` - Check the current luck multiplier factor.
+  - `/ld config preserveItemsOnDeath randomizer luckMultiplierFactor <newFactor>` - Change the luck multiplier factor.
