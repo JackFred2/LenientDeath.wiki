@@ -110,13 +110,16 @@ Requires Per-Player mode to be enabled for items and/or experience.
 ## Config Subcommand
 
 Allows a player to edit Lenient Death's config. For more details on configuring a specific feature with the command, see it's respective page.
+For more information on the available presets, see [the overview](Home#presets)
 
 - `/lenientdeath config <..config command>`.
+- `/lenientdeath config presets <preset name>`.
 
 #### Examples
 
 - `/lenientdeath config perPlayer playersCanChangeTheirOwnSetting`
 - `/ld config extendedDeathItemLifetime enabled true`
+- `/ld config presets generous`
 
 #### Requirements
 

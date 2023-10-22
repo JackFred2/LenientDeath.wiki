@@ -54,6 +54,19 @@ Lenient Death's config is stored in a JSON5 file under your `config` folder.
 To edit the config via the in-game command, you must either be an Operator on the server, or have the `lenientdeath.command.config` permission if a 
 plugin is available.
 
+#### Presets
+
+Using the command allows you to select from one of a number of presets. To apply one, use the command
+`/ld config preset <preset_name>`, though be aware that this is not reversible. The current presets available are:
+
+- `default`: The default Lenient Death config.
+- `onlyRandom`: Only enables the [randomizer](Preserve-Items-on-Death#Randomizer), giving any item a 25% chance to be
+                preserved.
+- `onlyVisuals`: Disables all functional features of the mod, leaving only the visual features - currently, this is the
+                [Item Glows](Dropped-Item-Glow).
+- `generous`: A lower-stress config; items have a 10 minute despawn time instead of the default 5 mintes, and experience
+              preservation is enabled at a 60% rate.
+
 ### Editing via text file
 
 The config file contains detailed comments for each option, and will auto-reload on the server when the file is updated. More information for each option can be found on it's appropriate wiki page.
