@@ -11,6 +11,16 @@ The primary feature, Lenient Death will allow you to keep _some_ of your items o
 
 For more information, see [[Preserve Items on Death]].
 
+## Item Resilience
+
+![A GIF of a player flying into the void, then having their items appear safely](https://i.imgur.com/Zxad4Ah.gif)
+
+A collection of rules to make dropped items more resistant to damage / mishandling. Currently, this allows you to give
+items fire, lava and cactus immunity, as well as teleport or keep items instead of destroying them in the void. Only void
+recovery is enabled by default.
+
+For more information, see [[Item Resilience]].
+
 ## Preserved Experience on Death
 
 When a player dies, they can keep some or all of their experience. Disabled by default.
@@ -64,8 +74,8 @@ Using the command allows you to select from one of a number of presets. To apply
                 preserved.
 - `onlyVisuals`: Disables all functional features of the mod, leaving only the visual features - currently, this is the
                 [Item Glows](Dropped-Item-Glow).
-- `generous`: A lower-stress config; items have a 10 minute despawn time instead of the default 5 mintes, and experience
-              preservation is enabled at a 60% rate.
+- `generous`: A lower-stress config; items have a 10 minute despawn time instead of the default 5 minutes, and experience
+              preservation is enabled at a 60% rate. Dropped items are also given fire & explosion immunity.
 
 ### Editing via text file
 
