@@ -1,0 +1,1 @@
+A collection of options to make item drops more resistant to damage.
