@@ -113,7 +113,7 @@ What item IDs should always be preserved, regardless of following settings?
     - `/ld config preserveItemsOnDeath alwaysPreserved items add <id>` - Add an item ID to the always preserved list.
     - `/ld config preserveItemsOnDeath alwaysPreserved items remove <id>` - Remove an item ID from the always preserved list.
 
-#### `$.preserveItemsOnDeath.alwaysDropped.tags`
+#### `$.preserveItemsOnDeath.alwaysPreserved.tags`
 
 What item tag IDs should always be preserved, regardless of following settings?
 
