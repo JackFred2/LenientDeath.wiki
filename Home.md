@@ -34,6 +34,16 @@ manage it via permissions or similar.
 
 For more information, see [[Per-Player]].
 
+## Death Coordinates
+
+When a player dies, the place they died at can be sent to them in chat. This looks like (in English):
+
+`[LD] You died at -5, 120, -47, in minecraft:overworld.`
+
+This message can also be sent to other admins online, or the server console.
+
+For more information, see [[Death Coordinates]].
+
 ## Dropped Item Glows
 
 ![An example of the item glow up close](https://i.imgur.com/Ps0mbnO.png)
