@@ -80,6 +80,7 @@ Using the command allows you to select from one of a number of presets. To apply
 `/ld config preset <preset_name>`, though be aware that this is not reversible. The current presets available are:
 
 - `default`: The default Lenient Death config.
+- `disabled`: Disables every feature in the mod. (1.0.6+)
 - `onlyRandom`: Only enables the [randomizer](Preserve-Items-on-Death#Randomizer), giving any item a 25% chance to be
                 preserved.
 - `onlyVisuals`: Disables all functional features of the mod, leaving only the visual features - currently, this is the
