@@ -294,7 +294,7 @@ To give yourself some items to test this feature, use the following commands:
 
 #### `$.preserveItemsOnDeath.randomizer.luckAdditiveFactor`
 
-How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players). This is applied after
+How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players) should add to the presevation chance. This is applied after
 the [multiplier factor](#preserveitemsondeathrandomizerluckmultiplierfactor).
 
 - Options: `[0, 200]`, treated as a percentage
@@ -305,8 +305,7 @@ the [multiplier factor](#preserveitemsondeathrandomizerluckmultiplierfactor).
 
 #### `$.preserveItemsOnDeath.randomizer.luckMultiplierFactor`
 
-How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players). This is applied before
-the [additive factor](#preserveitemsondeathrandomizerluckadditivefactor).
+How much a [player's luck attribute](https://minecraft.wiki/w/Attribute#Attributes_for_players) should multiply the preservation chance. This is applied beforethe [additive factor](#preserveitemsondeathrandomizerluckadditivefactor).
 
 - Options: `[0, 10]`
 - Default: `0`
