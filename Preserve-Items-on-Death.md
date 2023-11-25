@@ -141,8 +141,8 @@ Whether item types should be looked at for preservation purposes.
 
 #### `$.preserveItemsOnDeath.byItemType.<type>`
 
-How this given item type should be handled. If an item is part of multiple types, then the highest from the option list 
-below will be used.
+How this given item type should be handled. If an item is part of multiple types, then the first from the following order
+will be used: `drop` > `preserve` > `ignore`.
 
 The description for each of the following options are:
 
