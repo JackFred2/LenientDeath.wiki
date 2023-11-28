@@ -124,6 +124,22 @@ What item tag IDs should always be preserved, regardless of following settings?
     - `/ld config preserveItemsOnDeath alwaysPreserved tags add <id>` - Add an item tag ID to the always preserved list.
     - `/ld config preserveItemsOnDeath alwaysPreserved tags remove <id>` - Remove an item tag ID from the always preserved list.
 
+### Trinkets
+
+Version: 1.0.8+
+
+Lenient Death contains some options for specifically handling Trinkets from the [Trinkets](https://modrinth.com/mod/trinkets) library.
+
+#### `$.preserveItemsOnDeath.trinkets.overrideDestroyRule`
+
+Some Trinkets have a rule to destroy themselves upon death instead of the standard dropping; Lenient Death can override this. Note that this may break some game balance.
+
+- Options: `true`, `false`
+- Default: `false`
+- Commands:
+    - `/ld config preserveItemsOnDeath trinkets overrideDestroyRule` - Check if trinket destruction is overridden.
+    - `/ld config preserveItemsOnDeath trinkets overrideDestroyRule <true|false>` - Change if trinket destruction is overridden.
+
 ### By Item Type
 
 If the above options haven't decided on a strategy, then the item's type will be looked at. This mostly uses code-based
@@ -184,6 +200,11 @@ The description for each of the following options are:
   - Other items that can be 'equipped', but are not in the above categories
   - Examples: Skull Blocks
   - Default Rule: `ignore`
+- `trinkets`
+  - Items registered with the [Trinkets](https://modrinth.com/mod/trinkets) library. For more options, see `$.preserveItemsOnDeath.trinkets` above.
+  - Version: 1.0.8+
+  - Examples: none in Vanilla; Totem of Undying if Charm of Undying is installed
+  - Default Rule: `preserve`
 - `swords`
   - Sword-type melee weapons
   - Examples: Wooden Sword, Diamond Sword
