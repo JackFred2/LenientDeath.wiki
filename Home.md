@@ -59,6 +59,16 @@ When a player dies, their dropped items can be given an extended lifetime. Disab
 
 For more information, see [[Extended Death Item Lifetime]].
 
+## Move To Original Slots
+
+Version: 1.0.7+
+
+When a player picks up their death items, they will be moved to their original slots.
+
+![An image of a player pickup their items, with them being restored to their original slots.](https://i.imgur.com/qKwkit9.gif)
+
+For more information, see [[Move To Original Slots]].
+
 ## Command
 
 Lenient Death has a command to configure the mod in-game, as well as manage a player's per-player setting. For more details, see [[Command]].
