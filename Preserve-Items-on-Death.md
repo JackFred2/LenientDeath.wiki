@@ -293,6 +293,18 @@ Whether items have a random chance to be preserved, if otherwise undecided for.
   - `/ld config preserveItemsOnDeath randomizer preservedPercentage` - Check the current preservation chance.
   - `/ld config preserveItemsOnDeath randomizer preservedPercentage <newChance>` - Change the preservation chance.
 
+#### `$.preserveItemsOnDeath.randomizer.splitStacks`
+
+Since: 1.1.1
+
+Whether to treat stacks of items as a single entity, or to roll for each individual item in the stack.
+
+- Options: `true`, `false`
+- Default: `true`
+- Commands:
+  - `/ld config preserveItemsOnDeath randomizer splitStacks` - Check whether stacks are split during randomization.
+  - `/ld config preserveItemsOnDeath randomizer splitStacks <true|false>` - Change whether stacks are split during randomization.
+
 ### Randomizer Luck
 
 The randomizer can be affected by a player's luck attribute. The full formula for the preservation chance is as follows:
