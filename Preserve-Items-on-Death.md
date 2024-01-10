@@ -285,7 +285,7 @@ Whether items have a random chance to be preserved, if otherwise undecided for.
 
 #### `$.preserveItemsOnDeath.randomizer.preservedPercentage`
 
-Whether items have a random chance to be preserved, if otherwise undecided for.
+The percentage chance that a given item will be preserved.
 
 - Options: `[0, 100]` as a percentage
 - Default: `25`
