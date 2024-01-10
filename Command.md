@@ -67,7 +67,7 @@ Requires Per-Player mode to be enabled for items and/or experience.
 If the player has the ability to [change others' status](#change-others), then they are implicitly allowed to use this command.
 
 - Permissions Key: `lenientdeath.command.per_player.check_others`
-- Otherwise: Operator (permission level > `4`).
+- Otherwise: Operator (permission level >= `4`).
 
 ### Change Self
 
@@ -105,7 +105,7 @@ Allows a player to change another person's Per-Player status.
 Requires Per-Player mode to be enabled for items and/or experience.
 
 - Permissions Key: `lenientdeath.command.per_player.change_others`
-- Otherwise: Operator (permission level > `4`).
+- Otherwise: Operator (permission level >= `4`).
 
 ## Config Subcommand
 
@@ -124,7 +124,7 @@ For more information on the available presets, see [the overview](Home#presets)
 #### Requirements
 
 - Permissions Key: `lenientdeath.command.config`
-- Otherwise: Operator (permission level > `4`)
+- Otherwise: Operator (permission level >= `4`)
 
 ## Utilities
 
@@ -147,7 +147,7 @@ Allows you to check if a given item would pass Lenient Death's preservation chec
 #### Requirements
 
 - Permissions Key: `lenientdeath.command.utility.safe_check`
-- Otherwise: Operator (permission level > `4`)
+- Otherwise: Operator (permission level >= `4`)
 
 ### Item Tag Lister
 
@@ -163,4 +163,4 @@ Lists all items in a given item tag to chat.
 #### Requirements
 
 - Permissions Key: `lenientdeath.command.utility.list_tag_items`
-- Otherwise: Operator (permission level > `4`)
+- Otherwise: Operator (permission level >= `4`)
