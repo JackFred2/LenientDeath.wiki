@@ -126,6 +126,27 @@ For more information on the available presets, see [the overview](Home#presets)
 - Permissions Key: `lenientdeath.command.config`
 - Otherwise: Operator (permission level >= `4`)
 
+## Restore Inventory Subcommand
+
+### Requirements
+
+- Permissions Key: `lenientdeath.command.restore_nventory`
+- Otherwise: Operator (permission level >= `4`)
+
+### Listing Deaths
+
+`/ld deaths list` - List the running user's past deaths.
+
+`/ld deaths list <player>` - List the given user's past deaths.
+
+### Restoring
+
+By default, restoring an inventory will replace the player's current experience with the saved amount.
+
+`/ld deaths restore <player> <deathIndex>` - Give the given player a copy of the inventory from that death. This version drops any items that do not fit in their inventory.
+
+`/ld deaths restore <player> <deathIndex> replace` - Replace the given player's inventory with the copy from the given death. **This deletes any items currently in the player's inventory.**
+
 ## Utilities
 
 A collection of utilities you may find useful for configuring the rest of the mod.
