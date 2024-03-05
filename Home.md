@@ -46,7 +46,11 @@ For more information, see [[Death Coordinates]].
 
 ## Restore Inventory Command
 
-When a player dies, their inventories and experience levels are saved.
+![An example of the output of the restore command, showing a list of deaths and XP levels](https://i.imgur.com/ovhw3hi.png)
+
+When a player dies, their inventories and experience levels are saved to a file. Administrators can restore these inventories using a command.
+
+For more information, see [[Restore Inventory]].
 
 ## Dropped Item Glows
 
