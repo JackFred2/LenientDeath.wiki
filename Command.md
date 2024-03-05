@@ -128,6 +128,8 @@ For more information on the available presets, see [the overview](Home#presets)
 
 ## Restore Inventory Subcommand
 
+Lenient Death saves player's inventories at time of death, and allows admins to restore them. For more information, see [Restore Inventory](Restore-Inventory).
+
 ### Requirements
 
 - Permissions Key: `lenientdeath.command.restore_nventory`
