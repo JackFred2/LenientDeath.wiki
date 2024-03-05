@@ -25,7 +25,7 @@ Whether to restore experience along with items when restoring or replacing a use
 How many old inventories per-player to save before the oldest get pruned.
 
 - Options: `[0, 25]`
-- Default: `10`
+- Default: `5`
 - Commands:
   - `/ld config restoreInventory maxInventoriesSaved` - Check how many old inventories are saved.
   - `/ld config restoreInventory maxInventoriesSaved <new maximum>` - Change how many old inventories are saved.
