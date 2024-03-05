@@ -44,6 +44,10 @@ This message can also be sent to other admins online, or the server console.
 
 For more information, see [[Death Coordinates]].
 
+## Restore Inventory Command
+
+When a player dies, their inventories and experience levels are saved.
+
 ## Dropped Item Glows
 
 ![An example of the item glow up close](https://i.imgur.com/Ps0mbnO.png)
