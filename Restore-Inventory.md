@@ -10,7 +10,7 @@ The default command for restoring deaths is `/ld deaths` - For example usages of
 
 ## Configuration
 
-`$.restoreInventory.restoreExperience`
+#### `$.restoreInventory.restoreExperience`
 
 Whether to restore experience along with items when restoring or replacing a user's inventory.
 
@@ -20,7 +20,7 @@ Whether to restore experience along with items when restoring or replacing a use
   - `/ld config restoreInventory restoreExperience` - Check whether experience is also restored with items.
   - `/ld config restoreInventory restoreExperience <true|false>` - Change whether experience is also restored with items.
 
-`$.restoreInventory.maxInventoriesSaved`
+#### `$.restoreInventory.maxInventoriesSaved`
 
 How many old inventories per-player to save before the oldest get pruned.
 
