@@ -1,5 +1,7 @@
 While Lenient Death is installed, player's deaths are tracked, and allows admins to restore them using a command.
 
+Version: 1.2.0+
+
 ## Images
 
 ![An example of the output of the restore command, showing a list of deaths and XP levels](https://i.imgur.com/ovhw3hi.png)
